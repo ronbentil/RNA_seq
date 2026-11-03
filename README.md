@@ -37,11 +37,9 @@ A volcano plot was then made plotting the values of Adjusted P-value (from FDR c
 
 ### Figures
 
-[picture 1.tiff](https://github.com/user-attachments/files/34336525/picture.1.tiff)
-[picture 2.tiff](https://github.com/user-attachments/files/34336531/picture.2.tiff)
+<img width="3459" height="3200" alt="picture 1" src="https://github.com/user-attachments/assets/c8d66568-8d90-4704-8dd8-1e58c2ddb6e7" />
 
-
-
+<img width="4217" height="3050" alt="picture 2" src="https://github.com/user-attachments/assets/4132a05b-a53d-47ec-8816-62b9817a35dd" />
 
 
 ## Requirements
