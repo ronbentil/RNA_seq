@@ -55,7 +55,7 @@ Reciprocal BLAST analysis identified the the serotonin-associated gene, LOC11850
 
 ### Limitations
 
-Candidate genes came from exploratory volcano plots. However, confirming these associations requires count-based re-analysis, RT-qPCR validation, and functional tests by RNAi knockdown measuring ceramide levels, oogenesis, fecundity and Plasmodium infection which were not done within the scope of this project. 
+Candidate genes came from exploratory volcano plots. These genes are not yet confirmed as differentially expressed. However, confirming these associations requires count-based re-analysis, RT-qPCR validation, and functional tests by RNAi knockdown measuring ceramide levels, oogenesis, fecundity and Plasmodium infection which were not done within the scope of this project. 
 
 
 ## Requirements
