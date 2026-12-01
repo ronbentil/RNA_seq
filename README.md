@@ -88,5 +88,7 @@ Inputs:
 - A file containing a brief description of the background and approach of this short trial project as well as the entire project log is included
 
 ## Relevance and conclusions
-Serotonin and histamine both reach the mosquito in a vertebrate blood meal. These findings suggest the hypothesis that host-derived signals affect mosquito physiology, and provide tentative associated gene linkages and distinct pathways acted on in the mosquito. These however have not been functionally characterized in mosquitoes and therefore offers and opportunity for future work in this direction
+10 nM histamine is the blood level seen in severe malaria, and ingesting it made _An. stephensi_ more likely to take a second blood meal. It also increased midgut and salivary-gland infection with _P. yoelii_. 0.15 µM 5-HT is likewise the low, malaria-associated serotonin level, and it increased infection with _P. yoelii_ compared with controls. Both biogenic amines at malaria-associated levels also raised locomotor activity, in ways that depended on temperature and infection. Serotonin and histamine both reach the mosquito in a vertebrate blood meal. These findings suggest the hypothesis that host-derived signals affect mosquito physiology. 
+
+These whole-mosquito effects are well documented, but the genes behind them have not been functionally characterized in mosquitoes. These two genes are therefore candidate molecular links between these blood-meal amines and those phenotypes, providing tentative associated gene linkages and distinct pathways acted on in the mosquito. This is therefore an opportunity for future work in this direction
 
