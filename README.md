@@ -41,6 +41,12 @@ A volcano plot was then made plotting the values of Adjusted P-value (from FDR c
 
 <img width="4217" height="3050" alt="picture 2" src="https://github.com/user-attachments/assets/4132a05b-a53d-47ec-8816-62b9817a35dd" />
 
+## Additional interpretation
+
+| Gene | Treatment | Direction | NCBI annotation | Protein |
+|----------|----------|----------|----------|----------|
+| LOC118506051   | 0.15 uM Serotonin (5-HT)   | Down, log2FC -2.34   | protein FAN-like | 
+| LOC118503537   | 10 nM Histamine   | Up, log2FC +2.4   | uncharacterized   |
 
 ## Requirements
 
@@ -58,6 +64,7 @@ Inputs:
 1. Single-end FASTQ files (`.fastq.gz`)
 2. Adapter sequence file (`adapters.fa`)
 3. Reference genome and annotation (NCBI GCF_013141755.1), downloaded by `Ref_genome_build.txt`
+
 
 ## Important notes
 
