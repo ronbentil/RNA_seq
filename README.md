@@ -48,7 +48,18 @@ A volcano plot was then made plotting the values of Adjusted P-value (from FDR c
 | LOC118506051   | 0.15 uM Serotonin (5-HT)   | Down, log2FC -2.34   | protein FAN-like | 
 | LOC118503537   | 10 nM Histamine   | Up, log2FC +2.4   | uncharacterized   |
 
-Both candidates are biologically plausible mediators of known effects of malaria-associated histamine and 5-HT in An. stephensi. LOC118506051, a FAN orthologue, links ingested 5-HT to sphingolipid/ceramide signalling, a pathway implicated in midgut _Plasmodium_ development. LOC118503537, a putative Rca1/Emi-family APC/C regulator, links ingested histamine to cell-cycle control, a process essential for oogenesis.
+Exploratory RNA-seq analysis of _An. stephensi_ exposed to serotonin or histamine identified a distinct top candidate gene for each treatment.
+Both candidates are biologically plausible mediators of known effects of malaria-associated histamine and 5-HT in _An. stephensi_. 
+
+Reciprocal BLAST analysis identified the the serotonin-associated gene, LOC118506051, as an orthologue of mammalian FAN (NSMAF), an adaptor linking ingested 5-HT to sphingolipid/ceramide signalling, a pathway implicated in midgut _Plasmodium_ development; and the histamine-associated gene, LOC118503537, as a mosquito-conserved F-box protein with tentative similarity to a putative Rca1/Emi-family APC/C regulators of the cell cycle and meiosis,  a process essential for oogenesis. 
+
+Serotonin and histamine both reach the mosquito in a vertebrate blood meal. These findings suggest the hypothesis that host-derived signals affect mosquito physiology, and provide tentative associated gene linkages and distinct pathways acted on in the mosquito.
+
+
+### Limitations
+
+Candidate genes came from exploratory volcano plots. However, confirming these associations requires count-based re-analysis, RT-qPCR validation, and functional tests by RNAi knockdown measuring ceramide levels, oogenesis, fecundity and Plasmodium infection which were not done within the scope of this project. 
+
 
 ## Requirements
 
