@@ -53,9 +53,6 @@ Both candidates are biologically plausible mediators of known effects of malaria
 
 Reciprocal BLAST analysis identified the the serotonin-associated gene, LOC118506051, as an orthologue of mammalian FAN (NSMAF), an adaptor linking ingested 5-HT to sphingolipid/ceramide signalling, a pathway implicated in midgut _Plasmodium_ development; and the histamine-associated gene, LOC118503537, as a mosquito-conserved F-box protein with tentative similarity to a putative Rca1/Emi-family APC/C regulators of the cell cycle and meiosis,  a process essential for oogenesis. 
 
-Serotonin and histamine both reach the mosquito in a vertebrate blood meal. These findings suggest the hypothesis that host-derived signals affect mosquito physiology, and provide tentative associated gene linkages and distinct pathways acted on in the mosquito.
-
-
 ### Limitations
 
 Candidate genes came from exploratory volcano plots. However, confirming these associations requires count-based re-analysis, RT-qPCR validation, and functional tests by RNAi knockdown measuring ceramide levels, oogenesis, fecundity and Plasmodium infection which were not done within the scope of this project. 
@@ -89,3 +86,7 @@ Inputs:
 - `Transcript_quantification.txt` processes alignment files; abundance estimation is done in StringTie script 03.
 - Final abundance files were converted to CSV for differential gene expression analysis, which is not included here.
 - A file containing a brief description of the background and approach of this short trial project as well as the entire project log is included
+
+## Relevance and conclusions
+Serotonin and histamine both reach the mosquito in a vertebrate blood meal. These findings suggest the hypothesis that host-derived signals affect mosquito physiology, and provide tentative associated gene linkages and distinct pathways acted on in the mosquito. These however have not been functionally characterized in mosquitoes and therefore offers and opportunity for future work in this direction
+
