@@ -48,11 +48,6 @@ A volcano plot was then made plotting the values of Adjusted P-value (from FDR c
 | LOC118506051   | 0.15 uM Serotonin (5-HT)   | Down, log2FC -2.34   | protein FAN-like | 
 | LOC118503537   | 10 nM Histamine   | Up, log2FC +2.4   | uncharacterized   |
 
-
-### Both candidates are biologically plausible mediators of known effects of malaria-associated histamine and 5-HT in An. stephensi. LOC118506051, a FAN orthologue, links ingested 5-HT to sphingolipid/ceramide signalling, a pathway implicated in midgut _Plasmodium_ development. LOC118503537, a putative Rca1/Emi-family APC/C regulator, links ingested histamine to cell-cycle control, a process essential for oogenesis.
-
-
-
 ## Requirements
 
 Software:
